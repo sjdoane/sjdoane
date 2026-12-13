@@ -11,7 +11,7 @@ My work spans reinforcement learning, MuJoCo simulation, motion retargeting, and
 | Project | What to explore |
 | --- | --- |
 | [RL-Sculptor](https://github.com/sjdoane/RL-Sculptor) | A Python/FastAPI/React platform for generating and revising RL rewards from simulation rollouts, with research retrieval and checks on generated metrics. [Demo](https://www.loom.com/share/f13cda84b42b406ca48c8ceea2c36e17). |
-| [Humanoid Harness](https://github.com/sjdoane/humanoid-harness) | Research on revising reference guidance and task rewards for humanoid post-training. The public repository documents its development proxy, experiments, and integration limits. |
+| [CV Fruit Ninja](https://github.com/sjdoane/CVFruitNinja) | A webcam game that tracks both hands with MediaPipe. It checks the path between fingertip positions so a fast swipe can slice several pieces of fruit in one frame. |
 | [PIT Backtest](https://github.com/sjdoane/pit-backtest) | A point-in-time equity research framework with leakage checks, explicit cost assumptions, and reproducible figures. |
 | [Pendulum Drag Extraction](https://github.com/sjdoane/pendulum-drag-extraction) | A team experiment estimating drag from pendulum decay, with MATLAB analysis, apparatus details, figures, and the report. |
 
